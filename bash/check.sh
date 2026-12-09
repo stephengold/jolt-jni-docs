@@ -3,6 +3,10 @@
 set -e
 
 echo
+/usr/bin/shellcheck --version
+/usr/bin/shellcheck bash/check.sh
+
+echo
 /usr/bin/lein --version
 /usr/bin/lein cljfmt fix
 
