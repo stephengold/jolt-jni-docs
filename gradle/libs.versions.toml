@@ -21,7 +21,7 @@ jolt-jni-windows64avx2 = { module = "com.github.stephengold:jolt-jni-Windows64_a
 jolt-jni-windowsarm64 = { module = "com.github.stephengold:jolt-jni-Windows_ARM64", version.ref = "joltjni" }
 
 jruby = "org.jruby:jruby-complete:9.4.16.1"
-jython = "org.python:jython-slim:2.7.4"
+jython = "org.python:jython-slim:2.7.5"
 luaj-jse = "org.luaj:luaj-jse:3.0.1"
 
 luajava-base = { module = "party.iroiro.luajava:luajava", version.ref = "luajava" }
