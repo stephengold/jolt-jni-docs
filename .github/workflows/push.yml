@@ -34,7 +34,7 @@ jobs:
       - run: ./gradlew build install javadoc HelloJoltJni --console=plain --stacktrace
       - uses: DeLaGuardo/setup-clojure@13.8.0
         with:
-          lein: 2.13,1
+          lein: 2.13.1
       - run: lein run
 
   Java25-Windows64:
