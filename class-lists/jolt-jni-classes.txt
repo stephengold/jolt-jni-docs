@@ -325,6 +325,7 @@ com.github.stephengold.joltjni.SoftBodyShape
 com.github.stephengold.joltjni.SoftBodySharedSettings
 com.github.stephengold.joltjni.SoftBodySharedSettingsRef
 com.github.stephengold.joltjni.SoftBodyVertex
+com.github.stephengold.joltjni.SolvedContactManifold
 com.github.stephengold.joltjni.SpecifiedBroadPhaseLayerFilter
 com.github.stephengold.joltjni.SpecifiedObjectLayerFilter
 com.github.stephengold.joltjni.Sphere
@@ -442,8 +443,10 @@ com.github.stephengold.joltjni.enumerate.EPathRotationConstraintType
 com.github.stephengold.joltjni.enumerate.EPhysicsUpdateError
 com.github.stephengold.joltjni.enumerate.ERenderStrandColor
 com.github.stephengold.joltjni.enumerate.EResult
+com.github.stephengold.joltjni.enumerate.EShapeColor
 com.github.stephengold.joltjni.enumerate.EShapeSubType
 com.github.stephengold.joltjni.enumerate.EShapeType
+com.github.stephengold.joltjni.enumerate.ESoftBodyConstraintColor
 com.github.stephengold.joltjni.enumerate.ESpringMode
 com.github.stephengold.joltjni.enumerate.EStateRecorderState
 com.github.stephengold.joltjni.enumerate.EStreamType
