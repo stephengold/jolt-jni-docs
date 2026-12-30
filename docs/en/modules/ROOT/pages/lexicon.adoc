@@ -239,7 +239,8 @@ Furthermore, {Project} imposes a couple naming conventions of its own:
 |{url-api}/CollisionDispatch.html[CollisionDispatch]
 
 |{url-jolt-struct}collision_estimation_result.html[JPH::CollisionEstimationResult]
-|{url-api}/CollisionEstimationResult.html[CollisionEstimationResult]
+|{url-api}/CollisionEstimationResult.html[CollisionEstimationResult] +
+ {url-api}/readonly/ConstCollisionEstimationResult.html[ConstCollisionEstimationResult]
 
 |{url-jolt}collision_group.html[JPH::CollisionGroup]
 |{url-api}/CollisionGroup.html[CollisionGroup] +
@@ -751,6 +752,10 @@ Furthermore, {Project} imposes a couple naming conventions of its own:
 |{url-jolt}soft_body_vertex.html[JPH::SoftBodyVertex]
 |{url-api}/SoftBodyVertex.html[SoftBodyVertex] +
  {url-api}/readonly/ConstSoftBodyVertex.html[ConstSoftBodyVertex]
+
+|{url-jolt}solved_contact_manifold.html[JPH::SolvedContactManifold]
+|{url-api}/SolvedContactManifold.html[SolvedContactManifold] +
+ {url-api}/readonly/ConstSolvedContactManifold.html[ConstSolvedContactManifold]
 
 |{url-jolt}specified_broad_phase_layer_filter.html[JPH::SpecifiedBroadPhaseLayerFilter]
 |{url-api}/SpecifiedBroadPhaseLayerFilter.html[SpecifiedBroadPhaseLayerFilter]
