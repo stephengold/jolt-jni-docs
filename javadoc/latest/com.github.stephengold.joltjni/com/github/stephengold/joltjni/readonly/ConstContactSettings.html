@@ -159,6 +159,13 @@ extends <a href="ConstJoltPhysicsObject.html" title="interface in com.github.ste
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Copy the relative linear velocity (body 2 minus body 1).</div>
 </div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getReportContactSolved()" class="member-name-link">getReportContactSolved</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="block">Test whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved.</div>
+</div>
 </div>
 </div>
 </div>
@@ -284,6 +291,20 @@ extends <a href="ConstJoltPhysicsObject.html" title="interface in com.github.ste
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>a new velocity vector (meters per second in system coordinates)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getReportContactSolved()">
+<h3>getReportContactSolved</h3>
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">getReportContactSolved</span>()</div>
+<div class="block">Test whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved. The settings are unaffected.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd><code>true</code> if the callback is enabled, otherwise <code>false</code>
+ (default=false)</dd>
 </dl>
 </section>
 </li>

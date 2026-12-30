@@ -181,51 +181,65 @@ implements <a href="readonly/ConstContactSettings.html" title="interface in com.
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Copy the relative linear velocity (body 2 minus body 1).</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCombinedFriction(float)" class="member-name-link">setCombinedFriction</a><wbr>(float&nbsp;friction)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getReportContactSolved()" class="member-name-link">getReportContactSolved</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCombinedFriction(float)" class="member-name-link">setCombinedFriction</a><wbr>(float&nbsp;friction)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the combined friction for the body pair.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCombinedRestitution(float)" class="member-name-link">setCombinedRestitution</a><wbr>(float&nbsp;restitution)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCombinedRestitution(float)" class="member-name-link">setCombinedRestitution</a><wbr>(float&nbsp;restitution)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the combined restitution for the body pair.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvInertiaScale1(float)" class="member-name-link">setInvInertiaScale1</a><wbr>(float&nbsp;factor)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvInertiaScale1(float)" class="member-name-link">setInvInertiaScale1</a><wbr>(float&nbsp;factor)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the scale factor for the inverse inertia of body 1.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvInertiaScale2(float)" class="member-name-link">setInvInertiaScale2</a><wbr>(float&nbsp;factor)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvInertiaScale2(float)" class="member-name-link">setInvInertiaScale2</a><wbr>(float&nbsp;factor)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the scale factor for the inverse inertia of body 2.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvMassScale1(float)" class="member-name-link">setInvMassScale1</a><wbr>(float&nbsp;factor)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvMassScale1(float)" class="member-name-link">setInvMassScale1</a><wbr>(float&nbsp;factor)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the scale factor for the inverse mass of body 1.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvMassScale2(float)" class="member-name-link">setInvMassScale2</a><wbr>(float&nbsp;factor)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setInvMassScale2(float)" class="member-name-link">setInvMassScale2</a><wbr>(float&nbsp;factor)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the scale factor for the inverse mass of body 2.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setIsSensor(boolean)" class="member-name-link">setIsSensor</a><wbr>(boolean&nbsp;setting)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setIsSensor(boolean)" class="member-name-link">setIsSensor</a><wbr>(boolean&nbsp;setting)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter whether the contact should be treated as a sensor (no collision
  response).</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setRelativeAngularSurfaceVelocity(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setRelativeAngularSurfaceVelocity</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;omega)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setRelativeAngularSurfaceVelocity(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setRelativeAngularSurfaceVelocity</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;omega)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the relative angular velocity (body 2 minus body 1).</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setRelativeLinearSurfaceVelocity(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setRelativeLinearSurfaceVelocity</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setRelativeLinearSurfaceVelocity(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setRelativeLinearSurfaceVelocity</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Alter the relative linear velocity (body 2 minus body 1).</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setReportContactSolved(boolean)" class="member-name-link">setReportContactSolved</a><wbr>(boolean&nbsp;enable)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved.</div>
 </div>
 </div>
 </div>
@@ -399,6 +413,22 @@ implements <a href="readonly/ConstContactSettings.html" title="interface in com.
 </section>
 </li>
 <li>
+<section class="detail" id="setReportContactSolved(boolean)">
+<h3>setReportContactSolved</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setReportContactSolved</span><wbr><span class="parameters">(boolean&nbsp;enable)</span></div>
+<div class="block">Alter whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved. Needs to be re-enabled after each
+ <code>onContactAdded()</code> or <code>onContactPersisted()</code>. (native
+ attribute: mReportContactSolved)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>enable</code> - <code>true</code> to enable the callback, otherwise
+ <code>false</code> (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
 <section class="detail" id="getCombinedFriction()">
 <h3>getCombinedFriction</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">float</span>&nbsp;<span class="element-name">getCombinedFriction</span>()</div>
@@ -521,6 +551,23 @@ implements <a href="readonly/ConstContactSettings.html" title="interface in com.
 <dd><code><a href="readonly/ConstContactSettings.html#getRelativeLinearSurfaceVelocity()">getRelativeLinearSurfaceVelocity</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstContactSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstContactSettings</a></code></dd>
 <dt>Returns:</dt>
 <dd>a new velocity vector (meters per second in system coordinates)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getReportContactSolved()">
+<h3>getReportContactSolved</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getReportContactSolved</span>()</div>
+<div class="block">Test whether the contact should invoke
+ <code>ContactListener.onContactSolved()</code> each time its velocity
+ constraints are solved. The settings are unaffected. (native attribute:
+ mReportContactSolved)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstContactSettings.html#getReportContactSolved()">getReportContactSolved</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstContactSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstContactSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if the callback is enabled, otherwise <code>false</code>
+ (default=false)</dd>
 </dl>
 </section>
 </li>

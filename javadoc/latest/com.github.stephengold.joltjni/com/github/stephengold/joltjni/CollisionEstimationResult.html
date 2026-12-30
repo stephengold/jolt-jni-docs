@@ -93,11 +93,12 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>All Implemented Interfaces:</dt>
-<dd><code><a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a>&lt;<a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>&gt;</code></dd>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code>, <code><a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a>&lt;<a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>&gt;</code></dd>
 </dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">CollisionEstimationResult</span>
-<span class="extends-implements">extends <a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a></span></div>
+<span class="extends-implements">extends <a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>
+implements <a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></span></div>
 <div class="block">Store estimates of the contact and friction impulses associated with a
  collision, along with the resulting body velocities.</div>
 </section>
@@ -115,6 +116,10 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="block">Instantiate a default estimate.</div>
 </div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(com.github.stephengold.joltjni.readonly.ConstCollisionEstimationResult)" class="member-name-link">CollisionEstimationResult</a><wbr>(<a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a>&nbsp;original)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Instantiate a copy of the specified estimate.</div>
+</div>
 </div>
 </section>
 </li>
@@ -129,6 +134,26 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#appendContactImpulse(float)" class="member-name-link">appendContactImpulse</a><wbr>(float&nbsp;impulse)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Append a contact impulse.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#clearContactImpulses()" class="member-name-link">clearContactImpulses</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Clear all contact impulses.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#countContactImpulses()" class="member-name-link">countContactImpulses</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Return the number of contact impulses.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>float</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAngularFrictionImpulse()" class="member-name-link">getAngularFrictionImpulse</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Return the angular friction impulse.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAngularVelocity1()" class="member-name-link">getAngularVelocity1</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
@@ -149,30 +174,104 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Copy the angular velocity of body 2.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>float[]</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getContactImpulses()" class="member-name-link">getContactImpulses</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>float</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getContactImpulse(int)" class="member-name-link">getContactImpulse</a><wbr>(int&nbsp;index)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Return the impulse of the specified contact.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>float[]</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getContactImpulses()" class="member-name-link">getContactImpulses</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Copy the impulses to an array.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity1()" class="member-name-link">getLinearVelocity1</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Copy the linear velocity of body 1.</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFrictionImpulse()" class="member-name-link">getFrictionImpulse</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the (linear) friction impulse.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity1(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getLinearVelocity1</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFrictionImpulse(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getFrictionImpulse</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the (linear) friction impulse.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFrictionPoint()" class="member-name-link">getFrictionPoint</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the offset where friction is applied relative to the base offset of
+ the manifold.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFrictionPoint(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getFrictionPoint</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the offset where friction is applied relative to the base offset of
+ the manifold.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity1()" class="member-name-link">getLinearVelocity1</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Copy the linear velocity of body 1.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity2()" class="member-name-link">getLinearVelocity2</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity1(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getLinearVelocity1</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the linear velocity of body 1.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity2()" class="member-name-link">getLinearVelocity2</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the linear velocity of body 2.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity2(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getLinearVelocity2</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Copy the linear velocity of body 2.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLinearVelocity2(com.github.stephengold.joltjni.Vec3)" class="member-name-link">getLinearVelocity2</a><wbr>(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(com.github.stephengold.joltjni.readonly.ConstCollisionEstimationResult)" class="member-name-link">set</a><wbr>(<a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a>&nbsp;source)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Copy the linear velocity of body 2.</div>
+<div class="block">Copy the argument to the current estimate.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setAngularFrictionImpulse(float)" class="member-name-link">setAngularFrictionImpulse</a><wbr>(float&nbsp;impulse)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the angular friction impulse.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setAngularVelocity1(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setAngularVelocity1</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;w)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the angular velocity of body 1.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setAngularVelocity2(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setAngularVelocity2</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;w)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the angular velocity of body 2.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setContactImpulse(int,float)" class="member-name-link">setContactImpulse</a><wbr>(int&nbsp;index,
+ float&nbsp;impulse)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the impulse of the specified contact.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setFrictionImpulse(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setFrictionImpulse</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;impulse)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the (linear) friction impulse.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setFrictionPoint(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setFrictionPoint</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;offset)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the offset where friction is applied relative to the base offset of
+ the manifold.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLinearVelocity1(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setLinearVelocity1</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the linear velocity of body 1.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLinearVelocity2(com.github.stephengold.joltjni.readonly.Vec3Arg)" class="member-name-link">setLinearVelocity2</a><wbr>(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the linear velocity of body 2.</div>
 </div>
 </div>
 </div>
@@ -183,6 +282,12 @@ loadScripts(document, 'script');</script>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></h3>
 <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-java.lang.Comparable">Methods inherited from interface&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a></h3>
+<code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html#compareTo(T)" title="class or interface in java.lang" class="external-link">compareTo</a></code></div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-com.github.stephengold.joltjni.readonly.ConstJoltPhysicsObject">Methods inherited from interface&nbsp;com.github.stephengold.joltjni.readonly.<a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></h3>
+<code><a href="readonly/ConstJoltPhysicsObject.html#close()">close</a>, <a href="readonly/ConstJoltPhysicsObject.html#hasAssignedNativeObject()">hasAssignedNativeObject</a>, <a href="readonly/ConstJoltPhysicsObject.html#ownsNativeObject()">ownsNativeObject</a>, <a href="readonly/ConstJoltPhysicsObject.html#targetVa()">targetVa</a>, <a href="readonly/ConstJoltPhysicsObject.html#targetVaOrZero()">targetVaOrZero</a></code></div>
 </section>
 </li>
 </ul>
@@ -201,6 +306,17 @@ loadScripts(document, 'script');</script>
 <div class="block">Instantiate a default estimate.</div>
 </section>
 </li>
+<li>
+<section class="detail" id="&lt;init&gt;(com.github.stephengold.joltjni.readonly.ConstCollisionEstimationResult)">
+<h3>CollisionEstimationResult</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">CollisionEstimationResult</span><wbr><span class="parameters">(<a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a>&nbsp;original)</span></div>
+<div class="block">Instantiate a copy of the specified estimate.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>original</code> - the estimate to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
 </ul>
 </section>
 </li>
@@ -210,14 +326,174 @@ loadScripts(document, 'script');</script>
 <h2>Method Details</h2>
 <ul class="member-list">
 <li>
+<section class="detail" id="appendContactImpulse(float)">
+<h3>appendContactImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">appendContactImpulse</span><wbr><span class="parameters">(float&nbsp;impulse)</span></div>
+<div class="block">Append a contact impulse.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>impulse</code> - the desired impulse (in kilogram.meters per second)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="clearContactImpulses()">
+<h3>clearContactImpulses</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">clearContactImpulses</span>()</div>
+<div class="block">Clear all contact impulses. (native attribute: mContactImpulse)</div>
+</section>
+</li>
+<li>
+<section class="detail" id="set(com.github.stephengold.joltjni.readonly.ConstCollisionEstimationResult)">
+<h3>set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">set</span><wbr><span class="parameters">(<a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a>&nbsp;source)</span></div>
+<div class="block">Copy the argument to the current estimate.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>source</code> - the estimate to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setAngularFrictionImpulse(float)">
+<h3>setAngularFrictionImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setAngularFrictionImpulse</span><wbr><span class="parameters">(float&nbsp;impulse)</span></div>
+<div class="block">Alter the angular friction impulse. (native attribute:
+ mAngularFrictionImpulse)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>impulse</code> - the desired impulse value (in kilogram.meters per second,
+ default=0)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setAngularVelocity1(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setAngularVelocity1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setAngularVelocity1</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;w)</span></div>
+<div class="block">Alter the angular velocity of body 1. (native attribute:
+ mAngularVelocity1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>w</code> - the desired velocity vector (in radians per second, in system
+ coordinates, default=(0,0,0))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setAngularVelocity2(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setAngularVelocity2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setAngularVelocity2</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;w)</span></div>
+<div class="block">Alter the angular velocity of body 2. (native attribute:
+ mAngularVelocity2)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>w</code> - the desired velocity vector (in radians per second, in system
+ coordinates, default=(0,0,0))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setContactImpulse(int,float)">
+<h3>setContactImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setContactImpulse</span><wbr><span class="parameters">(int&nbsp;index,
+ float&nbsp;impulse)</span></div>
+<div class="block">Alter the impulse of the specified contact. (native attribute:
+ mContactImpulse)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>index</code> - which contact (&ge;0)</dd>
+<dd><code>impulse</code> - the desired impulse (in kilogram.meters per second)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setFrictionImpulse(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setFrictionImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setFrictionImpulse</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;impulse)</span></div>
+<div class="block">Alter the (linear) friction impulse. (native attribute: mFrictionImpulse)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>impulse</code> - the desired impulse (in kilogram.meters^2 per second, in
+ system coordinates, default=(0,0,0)))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setFrictionPoint(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setFrictionPoint</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setFrictionPoint</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;offset)</span></div>
+<div class="block">Alter the offset where friction is applied relative to the base offset of
+ the manifold. (native attribute: mFrictionPoint)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>offset</code> - the desired offset (in meters, default=(0,0,0))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setLinearVelocity1(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setLinearVelocity1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setLinearVelocity1</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</span></div>
+<div class="block">Alter the linear velocity of body 1. (native attribute: mLinearVelocity1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>velocity</code> - the desired velocity vector (meters per second in system
+ coordinates, default=(0,0,0)))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setLinearVelocity2(com.github.stephengold.joltjni.readonly.Vec3Arg)">
+<h3>setLinearVelocity2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setLinearVelocity2</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;velocity)</span></div>
+<div class="block">Alter the linear velocity of body 2. (native attribute: mLinearVelocity1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>velocity</code> - the desired velocity vector (meters per second in system
+ coordinates, default=(0,0,0)))</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="countContactImpulses()">
+<h3>countContactImpulses</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">countContactImpulses</span>()</div>
+<div class="block">Return the number of contact impulses. The estimate is unaffected.</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#countContactImpulses()">countContactImpulses</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Returns:</dt>
+<dd>the count (&ge;0)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getAngularFrictionImpulse()">
+<h3>getAngularFrictionImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">float</span>&nbsp;<span class="element-name">getAngularFrictionImpulse</span>()</div>
+<div class="block">Return the angular friction impulse. The estimate is unaffected. (native
+ attribute: mAngularFrictionImpulse)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getAngularFrictionImpulse()">getAngularFrictionImpulse</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Returns:</dt>
+<dd>the impulse value (in kilogram.meters per second)</dd>
+</dl>
+</section>
+</li>
+<li>
 <section class="detail" id="getAngularVelocity1()">
 <h3>getAngularVelocity1</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></span>&nbsp;<span class="element-name">getAngularVelocity1</span>()</div>
 <div class="block">Copy the angular velocity of body 1. The estimate is unaffected. (native
  attribute: mAngularVelocity1)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getAngularVelocity1()">getAngularVelocity1</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Returns:</dt>
-<dd>a new velocity vector (radians per second in system coordinates)</dd>
+<dd>a new velocity vector (in radians per second, in system
+ coordinates)</dd>
 </dl>
 </section>
 </li>
@@ -228,9 +504,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the angular velocity of body 1. The estimate is unaffected. (native
  attribute: mAngularVelocity1)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getAngularVelocity1(com.github.stephengold.joltjni.Vec3)">getAngularVelocity1</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Parameters:</dt>
-<dd><code>storeResult</code> - storage for the velocity (radians per second in system
- coordinates, not <code>null</code>, modified)</dd>
+<dd><code>storeResult</code> - storage for the velocity (in radians per second, in
+ system coordinates, not <code>null</code>, modified)</dd>
 </dl>
 </section>
 </li>
@@ -241,8 +519,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the angular velocity of body 2. The estimate is unaffected. (native
  attribute: mAngularVelocity2)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getAngularVelocity2()">getAngularVelocity2</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Returns:</dt>
-<dd>a new velocity vector (radians per second in system coordinates)</dd>
+<dd>a new velocity vector (in radians per second, in system
+ coordinates)</dd>
 </dl>
 </section>
 </li>
@@ -253,9 +534,27 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the angular velocity of body 2. The estimate is unaffected. (native
  attribute: mAngularVelocity2)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getAngularVelocity2(com.github.stephengold.joltjni.Vec3)">getAngularVelocity2</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Parameters:</dt>
-<dd><code>storeResult</code> - storage for the velocity (radians per second in system
- coordinates, not <code>null</code>, modified)</dd>
+<dd><code>storeResult</code> - storage for the velocity (in radians per second, in
+ system coordinates, not <code>null</code>, modified)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getContactImpulse(int)">
+<h3>getContactImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">float</span>&nbsp;<span class="element-name">getContactImpulse</span><wbr><span class="parameters">(int&nbsp;index)</span></div>
+<div class="block">Return the impulse of the specified contact. The estimate is unaffected.
+ (native attribute: mContactImpulse)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getContactImpulse(int)">getContactImpulse</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Parameters:</dt>
+<dd><code>index</code> - which contact (&ge;0)</dd>
+<dt>Returns:</dt>
+<dd>the impulse (in kilogram.meters per second)</dd>
 </dl>
 </section>
 </li>
@@ -263,10 +562,74 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="getContactImpulses()">
 <h3>getContactImpulses</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">float[]</span>&nbsp;<span class="element-name">getContactImpulses</span>()</div>
-<div class="block">Copy the impulses to an array. (native attribute: mContactImpulse)</div>
+<div class="block">Copy the impulses to an array. The estimate is unaffected. (native
+ attribute: mContactImpulse)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getContactImpulses()">getContactImpulses</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Returns:</dt>
-<dd>a new array of impulses (in kilogram.meter per second)</dd>
+<dd>a new array of impulses (in kilogram.meters per second)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getFrictionImpulse()">
+<h3>getFrictionImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></span>&nbsp;<span class="element-name">getFrictionImpulse</span>()</div>
+<div class="block">Copy the (linear) friction impulse. The estimate is unaffected. (native
+ attribute: mFrictionImpulse)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getFrictionImpulse()">getFrictionImpulse</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Returns:</dt>
+<dd>a new impulse vector (in kilogram.meters^2 per second, in system
+ coordinates)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getFrictionImpulse(com.github.stephengold.joltjni.Vec3)">
+<h3>getFrictionImpulse</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getFrictionImpulse</span><wbr><span class="parameters">(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</span></div>
+<div class="block">Copy the (linear) friction impulse. The estimate is unaffected. (native
+ attribute: mFrictionImpulse)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getFrictionImpulse(com.github.stephengold.joltjni.Vec3)">getFrictionImpulse</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Parameters:</dt>
+<dd><code>storeResult</code> - storage for the impulse (in kilogram.meters^2 per
+ second, in system coordinates, not <code>null</code>, modified)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getFrictionPoint()">
+<h3>getFrictionPoint</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a></span>&nbsp;<span class="element-name">getFrictionPoint</span>()</div>
+<div class="block">Copy the offset where friction is applied relative to the base offset of
+ the manifold. The estimate is unaffected. (native attribute:
+ mFrictionPoint)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getFrictionPoint()">getFrictionPoint</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Returns:</dt>
+<dd>the offset (in meters)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getFrictionPoint(com.github.stephengold.joltjni.Vec3)">
+<h3>getFrictionPoint</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">getFrictionPoint</span><wbr><span class="parameters">(<a href="Vec3.html" title="class in com.github.stephengold.joltjni">Vec3</a>&nbsp;storeResult)</span></div>
+<div class="block">Copy the offset where friction is applied relative to the base offset of
+ the manifold. The estimate is unaffected. (native attribute:
+ mFrictionPoint)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getFrictionPoint(com.github.stephengold.joltjni.Vec3)">getFrictionPoint</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
+<dt>Parameters:</dt>
+<dd><code>storeResult</code> - storage for the offset (in meters, not <code>null</code>,
+ modified)</dd>
 </dl>
 </section>
 </li>
@@ -277,8 +640,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the linear velocity of body 1. The estimate is unaffected. (native
  attribute: mLinearVelocity1)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getLinearVelocity1()">getLinearVelocity1</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Returns:</dt>
-<dd>a new velocity vector (meters per second in system coordinates)</dd>
+<dd>a new velocity vector (in meters per second, in system
+ coordinates)</dd>
 </dl>
 </section>
 </li>
@@ -289,9 +655,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the linear velocity of body 1. The estimate is unaffected. (native
  attribute: mLinearVelocity1)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getLinearVelocity1(com.github.stephengold.joltjni.Vec3)">getLinearVelocity1</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Parameters:</dt>
-<dd><code>storeResult</code> - storage for the velocity (meters per second in system
- coordinates, not <code>null</code>, modified)</dd>
+<dd><code>storeResult</code> - storage for the velocity (in meters per second, in
+ system coordinates, not <code>null</code>, modified)</dd>
 </dl>
 </section>
 </li>
@@ -302,8 +670,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the linear velocity of body 2. The estimate is unaffected. (native
  attribute: mLinearVelocity1)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getLinearVelocity2()">getLinearVelocity2</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Returns:</dt>
-<dd>a new velocity vector (meters per second in system coordinates)</dd>
+<dd>a new velocity vector (in meters per second, in system
+ coordinates)</dd>
 </dl>
 </section>
 </li>
@@ -314,9 +685,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Copy the linear velocity of body 2. The estimate is unaffected. (native
  attribute: mLinearVelocity2)</div>
 <dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstCollisionEstimationResult.html#getLinearVelocity2(com.github.stephengold.joltjni.Vec3)">getLinearVelocity2</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstCollisionEstimationResult.html" title="interface in com.github.stephengold.joltjni.readonly">ConstCollisionEstimationResult</a></code></dd>
 <dt>Parameters:</dt>
-<dd><code>storeResult</code> - storage for the velocity (meters per second in system
- coordinates, not <code>null</code>, modified)</dd>
+<dd><code>storeResult</code> - storage for the velocity (in meters per second, in
+ system coordinates, not <code>null</code>, modified)</dd>
 </dl>
 </section>
 </li>

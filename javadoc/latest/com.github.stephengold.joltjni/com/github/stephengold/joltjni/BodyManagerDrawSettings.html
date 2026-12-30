@@ -48,7 +48,7 @@ loadScripts(document, 'script');</script>
 <ul>
 <li>Field</li>
 <li><a href="#constructor-detail">Constr</a></li>
-<li>Method</li>
+<li><a href="#method-detail">Method</a></li>
 </ul>
 </li>
 </ul>
@@ -66,7 +66,7 @@ loadScripts(document, 'script');</script>
 <li>Detail:&nbsp;</li>
 <li>Field&nbsp;|&nbsp;</li>
 <li><a href="#constructor-detail">Constr</a>&nbsp;|&nbsp;</li>
-<li>Method</li>
+<li><a href="#method-detail">Method</a></li>
 </ul>
 </div>
 <div class="nav-list-search"><a href="../../../../../search.html">SEARCH</a>
@@ -93,11 +93,12 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>All Implemented Interfaces:</dt>
-<dd><code><a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a>&lt;<a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>&gt;</code></dd>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code>, <code><a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></code>, <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a>&lt;<a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>&gt;</code></dd>
 </dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">BodyManagerDrawSettings</span>
-<span class="extends-implements">extends <a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a></span></div>
+<span class="extends-implements">extends <a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>
+implements <a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></span></div>
 <div class="block">Render settings for debug visualization. (native type:
  <code>BodyManager::DrawSettings</code>)</div>
 </section>
@@ -115,7 +116,7 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="block">Instantiate settings with the default values.</div>
 </div>
-<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(com.github.stephengold.joltjni.BodyManagerDrawSettings)" class="member-name-link">BodyManagerDrawSettings</a><wbr>(<a href="BodyManagerDrawSettings.html" title="class in com.github.stephengold.joltjni">BodyManagerDrawSettings</a>&nbsp;original)</code></div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(com.github.stephengold.joltjni.readonly.ConstBodyManagerDrawSettings)" class="member-name-link">BodyManagerDrawSettings</a><wbr>(<a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a>&nbsp;original)</code></div>
 <div class="col-last odd-row-color">
 <div class="block">Instantiate a copy of the specified settings.</div>
 </div>
@@ -126,12 +127,285 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
+<div id="method-summary-table">
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Method</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawBoundingBox()" class="member-name-link">getDrawBoundingBox</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the bounding box of each body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawCenterOfMassTransform()" class="member-name-link">getDrawCenterOfMassTransform</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the center of mass of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawGetSupportFunction()" class="member-name-link">getDrawGetSupportFunction</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the <code>GetSupport()</code> function.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawGetSupportingFace()" class="member-name-link">getDrawGetSupportingFace</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize faces that were found to be colliding.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawMassAndInertia()" class="member-name-link">getDrawMassAndInertia</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the inertia of each body as its box equivalent.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawShape()" class="member-name-link">getDrawShape</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the shape of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="enumerate/EShapeColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">EShapeColor</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawShapeColor()" class="member-name-link">getDrawShapeColor</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Return the coloring scheme for shapes.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawShapeWireframe()" class="member-name-link">getDrawShapeWireframe</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to draw wireframes when <code>mDrawShapes</code> is <code>true</code>.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSleepStats()" class="member-name-link">getDrawSleepStats</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the sleep-algorithm state of each body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyBendConstraints()" class="member-name-link">getDrawSoftBodyBendConstraints</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the bend constraints of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="enumerate/ESoftBodyConstraintColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">ESoftBodyConstraintColor</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyConstraintColor()" class="member-name-link">getDrawSoftBodyConstraintColor</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Return the coloring scheme for soft-body constraints.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyEdgeConstraints()" class="member-name-link">getDrawSoftBodyEdgeConstraints</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the edge constraints of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyLraConstraints()" class="member-name-link">getDrawSoftBodyLraConstraints</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the LRA constraints of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyPredictedBounds()" class="member-name-link">getDrawSoftBodyPredictedBounds</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the predicted bounds of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyRodBendTwistConstraints()" class="member-name-link">getDrawSoftBodyRodBendTwistConstraints</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the rod bend/twist constraints of each soft
+ body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyRods()" class="member-name-link">getDrawSoftBodyRods</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the rods of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyRodStates()" class="member-name-link">getDrawSoftBodyRodStates</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the rod orientations and angular velocities of
+ each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodySkinConstraints()" class="member-name-link">getDrawSoftBodySkinConstraints</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the skin constraints of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyVertexVelocities()" class="member-name-link">getDrawSoftBodyVertexVelocities</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the velocities of the vertices of each soft
+ body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyVertices()" class="member-name-link">getDrawSoftBodyVertices</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the vertices of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSoftBodyVolumeConstraints()" class="member-name-link">getDrawSoftBodyVolumeConstraints</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the volume constraints of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawSupportDirection()" class="member-name-link">getDrawSupportDirection</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the direction mapped to a specific point when
+ <code>mDrawGetSupportFunction</code> is <code>true</code>.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawVelocity()" class="member-name-link">getDrawVelocity</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the velocity vector of each body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDrawWorldTransform()" class="member-name-link">getDrawWorldTransform</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Test whether to visualize the world transform of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(com.github.stephengold.joltjni.readonly.ConstBodyManagerDrawSettings)" class="member-name-link">set</a><wbr>(<a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a>&nbsp;source)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the argument to the current settings.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawBoundingBox(boolean)" class="member-name-link">setDrawBoundingBox</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the bounding box of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawCenterOfMassTransform(boolean)" class="member-name-link">setDrawCenterOfMassTransform</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the center of mass of each body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawGetSupportFunction(boolean)" class="member-name-link">setDrawGetSupportFunction</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the <code>GetSupport()</code> function.(native
+ attribute: mDrawGetSupportFunction)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawGetSupportingFace(boolean)" class="member-name-link">setDrawGetSupportingFace</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize faces that were found to be colliding.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawMassAndInertia(boolean)" class="member-name-link">setDrawMassAndInertia</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the inertia of each body as its box
+ equivalent.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawShape(boolean)" class="member-name-link">setDrawShape</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the shape of each body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawShapeColor(com.github.stephengold.joltjni.enumerate.EShapeColor)" class="member-name-link">setDrawShapeColor</a><wbr>(<a href="enumerate/EShapeColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">EShapeColor</a>&nbsp;color)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the coloring scheme for shapes.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawShapeWireframe(boolean)" class="member-name-link">setDrawShapeWireframe</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to draw wireframes when <code>mDrawShapes</code> is
+ <code>true</code>.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSleepStats(boolean)" class="member-name-link">setDrawSleepStats</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the sleep-algorithm state of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyBendConstraints(boolean)" class="member-name-link">setDrawSoftBodyBendConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the bend constraints of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyConstraintColor(com.github.stephengold.joltjni.enumerate.ESoftBodyConstraintColor)" class="member-name-link">setDrawSoftBodyConstraintColor</a><wbr>(<a href="enumerate/ESoftBodyConstraintColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">ESoftBodyConstraintColor</a>&nbsp;color)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter the coloring scheme for soft-body constraints.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyEdgeConstraints(boolean)" class="member-name-link">setDrawSoftBodyEdgeConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the edge constraints of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyLraConstraints(boolean)" class="member-name-link">setDrawSoftBodyLraConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the LRA constraints of each soft body.(native
+ attribute: mDrawSoftBodyLRAConstraints)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyPredictedBounds(boolean)" class="member-name-link">setDrawSoftBodyPredictedBounds</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the predicted bounds of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyRodBendTwistConstraints(boolean)" class="member-name-link">setDrawSoftBodyRodBendTwistConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the rod bend/twist constraints of each soft
+ body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyRods(boolean)" class="member-name-link">setDrawSoftBodyRods</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the rods of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyRodStates(boolean)" class="member-name-link">setDrawSoftBodyRodStates</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the rod orientations and angular velocities of
+ each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodySkinConstraints(boolean)" class="member-name-link">setDrawSoftBodySkinConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the skin constraints of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyVertexVelocities(boolean)" class="member-name-link">setDrawSoftBodyVertexVelocities</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the velocities of the vertices of each soft
+ body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyVertices(boolean)" class="member-name-link">setDrawSoftBodyVertices</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the vertices of each soft body.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSoftBodyVolumeConstraints(boolean)" class="member-name-link">setDrawSoftBodyVolumeConstraints</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the volume constraints of each soft body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawSupportDirection(boolean)" class="member-name-link">setDrawSupportDirection</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the direction mapped to a specific point when
+ <code>mDrawGetSupportFunction</code> is <code>true</code>.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawVelocity(boolean)" class="member-name-link">setDrawVelocity</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the velocity vector of each body.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDrawWorldTransform(boolean)" class="member-name-link">setDrawWorldTransform</a><wbr>(boolean&nbsp;draw)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Alter whether to visualize the world transform of each body.</div>
+</div>
+</div>
+</div>
+</div>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-com.github.stephengold.joltjni.JoltPhysicsObject">Methods inherited from class&nbsp;com.github.stephengold.joltjni.<a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a></h3>
 <code><a href="JoltPhysicsObject.html#close()">close</a>, <a href="JoltPhysicsObject.html#compareTo(com.github.stephengold.joltjni.JoltPhysicsObject)">compareTo</a>, <a href="JoltPhysicsObject.html#equals(java.lang.Object)">equals</a>, <a href="JoltPhysicsObject.html#getContainingObject()">getContainingObject</a>, <a href="JoltPhysicsObject.html#hasAssignedNativeObject()">hasAssignedNativeObject</a>, <a href="JoltPhysicsObject.html#hashCode()">hashCode</a>, <a href="JoltPhysicsObject.html#isCleanerStarted()">isCleanerStarted</a>, <a href="JoltPhysicsObject.html#ownsNativeObject()">ownsNativeObject</a>, <a href="JoltPhysicsObject.html#setVirtualAddress(long)">setVirtualAddress</a>, <a href="JoltPhysicsObject.html#setVirtualAddress(long,java.lang.Runnable)">setVirtualAddress</a>, <a href="JoltPhysicsObject.html#startCleaner()">startCleaner</a>, <a href="JoltPhysicsObject.html#targetVa()">targetVa</a>, <a href="JoltPhysicsObject.html#targetVaOrZero()">targetVaOrZero</a>, <a href="JoltPhysicsObject.html#toString()">toString</a>, <a href="JoltPhysicsObject.html#va()">va</a></code></div>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></h3>
 <code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-java.lang.Comparable">Methods inherited from interface&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a></h3>
+<code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html#compareTo(T)" title="class or interface in java.lang" class="external-link">compareTo</a></code></div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-com.github.stephengold.joltjni.readonly.ConstJoltPhysicsObject">Methods inherited from interface&nbsp;com.github.stephengold.joltjni.readonly.<a href="readonly/ConstJoltPhysicsObject.html" title="interface in com.github.stephengold.joltjni.readonly">ConstJoltPhysicsObject</a></h3>
+<code><a href="readonly/ConstJoltPhysicsObject.html#close()">close</a>, <a href="readonly/ConstJoltPhysicsObject.html#hasAssignedNativeObject()">hasAssignedNativeObject</a>, <a href="readonly/ConstJoltPhysicsObject.html#ownsNativeObject()">ownsNativeObject</a>, <a href="readonly/ConstJoltPhysicsObject.html#targetVa()">targetVa</a>, <a href="readonly/ConstJoltPhysicsObject.html#targetVaOrZero()">targetVaOrZero</a></code></div>
 </section>
 </li>
 </ul>
@@ -151,13 +425,685 @@ loadScripts(document, 'script');</script>
 </section>
 </li>
 <li>
-<section class="detail" id="&lt;init&gt;(com.github.stephengold.joltjni.BodyManagerDrawSettings)">
+<section class="detail" id="&lt;init&gt;(com.github.stephengold.joltjni.readonly.ConstBodyManagerDrawSettings)">
 <h3>BodyManagerDrawSettings</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">BodyManagerDrawSettings</span><wbr><span class="parameters">(<a href="BodyManagerDrawSettings.html" title="class in com.github.stephengold.joltjni">BodyManagerDrawSettings</a>&nbsp;original)</span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">BodyManagerDrawSettings</span><wbr><span class="parameters">(<a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a>&nbsp;original)</span></div>
 <div class="block">Instantiate a copy of the specified settings.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>original</code> - the settings to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
+</ul>
+</section>
+</li>
+<!-- ============ METHOD DETAIL ========== -->
+<li>
+<section class="method-details" id="method-detail">
+<h2>Method Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="set(com.github.stephengold.joltjni.readonly.ConstBodyManagerDrawSettings)">
+<h3>set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">set</span><wbr><span class="parameters">(<a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a>&nbsp;source)</span></div>
+<div class="block">Copy the argument to the current settings.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>source</code> - the settings to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawBoundingBox(boolean)">
+<h3>setDrawBoundingBox</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawBoundingBox</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the bounding box of each body. (native
+ attribute: mDrawBoundingBox)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false}</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawCenterOfMassTransform(boolean)">
+<h3>setDrawCenterOfMassTransform</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawCenterOfMassTransform</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the center of mass of each body. (native
+ attribute: mDrawCenterOfMassTransform)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawGetSupportFunction(boolean)">
+<h3>setDrawGetSupportFunction</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawGetSupportFunction</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the <code>GetSupport()</code> function.(native
+ attribute: mDrawGetSupportFunction)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawGetSupportingFace(boolean)">
+<h3>setDrawGetSupportingFace</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawGetSupportingFace</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize faces that were found to be colliding. (native
+ attribute: mDrawGetSupportingFace)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawMassAndInertia(boolean)">
+<h3>setDrawMassAndInertia</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawMassAndInertia</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the inertia of each body as its box
+ equivalent. (native attribute: mDrawMassAndInertia)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawShape(boolean)">
+<h3>setDrawShape</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawShape</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the shape of each body. (native attribute:
+ mDrawShape)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=true)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawShapeColor(com.github.stephengold.joltjni.enumerate.EShapeColor)">
+<h3>setDrawShapeColor</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawShapeColor</span><wbr><span class="parameters">(<a href="enumerate/EShapeColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">EShapeColor</a>&nbsp;color)</span></div>
+<div class="block">Alter the coloring scheme for shapes. (native attribute: mDrawShapeColor)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>color</code> - the desired coloring scheme (not <code>null</code>,
+ default=MotionTypeColor)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawShapeWireframe(boolean)">
+<h3>setDrawShapeWireframe</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawShapeWireframe</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to draw wireframes when <code>mDrawShapes</code> is
+ <code>true</code>. (native attribute: mDrawShapeWireframe)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSleepStats(boolean)">
+<h3>setDrawSleepStats</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSleepStats</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the sleep-algorithm state of each body.
+ (native attribute: mDrawSleepStats)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyBendConstraints(boolean)">
+<h3>setDrawSoftBodyBendConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyBendConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the bend constraints of each soft body.
+ (native attribute: mDrawSoftBodyBendConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyConstraintColor(com.github.stephengold.joltjni.enumerate.ESoftBodyConstraintColor)">
+<h3>setDrawSoftBodyConstraintColor</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyConstraintColor</span><wbr><span class="parameters">(<a href="enumerate/ESoftBodyConstraintColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">ESoftBodyConstraintColor</a>&nbsp;color)</span></div>
+<div class="block">Alter the coloring scheme for soft-body constraints. (native attribute:
+ mDrawSoftBodyConstraintColor)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>color</code> - the desired coloring scheme <code>null</code>,
+ default=ConstraintType)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyEdgeConstraints(boolean)">
+<h3>setDrawSoftBodyEdgeConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyEdgeConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the edge constraints of each soft body.
+ (native attribute: mDrawSoftBodyEdgeConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyLraConstraints(boolean)">
+<h3>setDrawSoftBodyLraConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyLraConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the LRA constraints of each soft body.(native
+ attribute: mDrawSoftBodyLRAConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyPredictedBounds(boolean)">
+<h3>setDrawSoftBodyPredictedBounds</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyPredictedBounds</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the predicted bounds of each soft body.
+ (native attribute: mDrawSoftBodyPredictedBounds)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyRodBendTwistConstraints(boolean)">
+<h3>setDrawSoftBodyRodBendTwistConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyRodBendTwistConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the rod bend/twist constraints of each soft
+ body. (native attribute: mDrawSoftBodyRodBendTwistConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyRods(boolean)">
+<h3>setDrawSoftBodyRods</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyRods</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the rods of each soft body. (native attribute:
+ mDrawSoftBodyRods)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyRodStates(boolean)">
+<h3>setDrawSoftBodyRodStates</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyRodStates</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the rod orientations and angular velocities of
+ each soft body. (native attribute: mDrawSoftBodyRodStates)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodySkinConstraints(boolean)">
+<h3>setDrawSoftBodySkinConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodySkinConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the skin constraints of each soft body.
+ (native attribute: mDrawSoftBodySkinConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyVertexVelocities(boolean)">
+<h3>setDrawSoftBodyVertexVelocities</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyVertexVelocities</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the velocities of the vertices of each soft
+ body. (native attribute: mDrawSoftBodyVertexVelocities)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyVertices(boolean)">
+<h3>setDrawSoftBodyVertices</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyVertices</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the vertices of each soft body. (native
+ attribute: mDrawSoftBodyVertices)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSoftBodyVolumeConstraints(boolean)">
+<h3>setDrawSoftBodyVolumeConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSoftBodyVolumeConstraints</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the volume constraints of each soft body.
+ (native attribute: mDrawSoftBodyVolumeConstraints)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawSupportDirection(boolean)">
+<h3>setDrawSupportDirection</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawSupportDirection</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the direction mapped to a specific point when
+ <code>mDrawGetSupportFunction</code> is <code>true</code>. (native attribute:
+ mDrawSupportDirection)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawVelocity(boolean)">
+<h3>setDrawVelocity</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawVelocity</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the velocity vector of each body. (native
+ attribute: mDrawVelocity)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setDrawWorldTransform(boolean)">
+<h3>setDrawWorldTransform</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setDrawWorldTransform</span><wbr><span class="parameters">(boolean&nbsp;draw)</span></div>
+<div class="block">Alter whether to visualize the world transform of each body. (native
+ attribute: mDrawWorldTransform)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>draw</code> - <code>true</code> to visualize, <code>false</code> means don't
+ visualize (default=false)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawBoundingBox()">
+<h3>getDrawBoundingBox</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawBoundingBox</span>()</div>
+<div class="block">Test whether to visualize the bounding box of each body. The settings are
+ unaffected. (native attribute: mDrawBoundingBox)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawBoundingBox()">getDrawBoundingBox</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawCenterOfMassTransform()">
+<h3>getDrawCenterOfMassTransform</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawCenterOfMassTransform</span>()</div>
+<div class="block">Test whether to visualize the center of mass of each body. The settings
+ are unaffected. (native attribute: mDrawCenterOfMassTransform)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawCenterOfMassTransform()">getDrawCenterOfMassTransform</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawGetSupportFunction()">
+<h3>getDrawGetSupportFunction</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawGetSupportFunction</span>()</div>
+<div class="block">Test whether to visualize the <code>GetSupport()</code> function. The settings
+ are unaffected. (native attribute: mDrawGetSupportFunction)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawGetSupportFunction()">getDrawGetSupportFunction</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawGetSupportingFace()">
+<h3>getDrawGetSupportingFace</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawGetSupportingFace</span>()</div>
+<div class="block">Test whether to visualize faces that were found to be colliding. The
+ settings are unaffected. (native attribute: mDrawGetSupportingFace)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawGetSupportingFace()">getDrawGetSupportingFace</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawMassAndInertia()">
+<h3>getDrawMassAndInertia</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawMassAndInertia</span>()</div>
+<div class="block">Test whether to visualize the inertia of each body as its box equivalent.
+ The settings are unaffected. (native attribute: mDrawMassAndInertia)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawMassAndInertia()">getDrawMassAndInertia</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawShape()">
+<h3>getDrawShape</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawShape</span>()</div>
+<div class="block">Test whether to visualize the shape of each body. The settings are
+ unaffected. (native attribute: mDrawShape)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawShape()">getDrawShape</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawShapeColor()">
+<h3>getDrawShapeColor</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="enumerate/EShapeColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">EShapeColor</a></span>&nbsp;<span class="element-name">getDrawShapeColor</span>()</div>
+<div class="block">Return the coloring scheme for shapes. The settings are unaffected.
+ (native attribute: mDrawShapeColor)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawShapeColor()">getDrawShapeColor</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd>an enum value (not <code>null</code>)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawShapeWireframe()">
+<h3>getDrawShapeWireframe</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawShapeWireframe</span>()</div>
+<div class="block">Test whether to draw wireframes when <code>mDrawShapes</code> is <code>true</code>.
+ The settings are unaffected. (native attribute: mDrawShapeWireframe)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawShapeWireframe()">getDrawShapeWireframe</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if wireframe, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSleepStats()">
+<h3>getDrawSleepStats</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSleepStats</span>()</div>
+<div class="block">Test whether to visualize the sleep-algorithm state of each body. The
+ settings are unaffected. (native attribute: mDrawSleepStats)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSleepStats()">getDrawSleepStats</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyBendConstraints()">
+<h3>getDrawSoftBodyBendConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyBendConstraints</span>()</div>
+<div class="block">Test whether to visualize the bend constraints of each soft body. The
+ settings are unaffected. (native attribute: mDrawSoftBodyBendConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyBendConstraints()">getDrawSoftBodyBendConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyConstraintColor()">
+<h3>getDrawSoftBodyConstraintColor</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="enumerate/ESoftBodyConstraintColor.html" title="enum class in com.github.stephengold.joltjni.enumerate">ESoftBodyConstraintColor</a></span>&nbsp;<span class="element-name">getDrawSoftBodyConstraintColor</span>()</div>
+<div class="block">Return the coloring scheme for soft-body constraints. The settings are
+ unaffected. (native attribute: mDrawSoftBodyConstraintColor)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyConstraintColor()">getDrawSoftBodyConstraintColor</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd>an enum value (not <code>null</code>)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyEdgeConstraints()">
+<h3>getDrawSoftBodyEdgeConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyEdgeConstraints</span>()</div>
+<div class="block">Test whether to visualize the edge constraints of each soft body. The
+ settings are unaffected. (native attribute: mDrawSoftBodyEdgeConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyEdgeConstraints()">getDrawSoftBodyEdgeConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyLraConstraints()">
+<h3>getDrawSoftBodyLraConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyLraConstraints</span>()</div>
+<div class="block">Test whether to visualize the LRA constraints of each soft body. The
+ settings are unaffected. (native attribute: mDrawSoftBodyLRAConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyLraConstraints()">getDrawSoftBodyLraConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyPredictedBounds()">
+<h3>getDrawSoftBodyPredictedBounds</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyPredictedBounds</span>()</div>
+<div class="block">Test whether to visualize the predicted bounds of each soft body. The
+ settings are unaffected. (native attribute: mDrawSoftBodyPredictedBounds)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyPredictedBounds()">getDrawSoftBodyPredictedBounds</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyRodBendTwistConstraints()">
+<h3>getDrawSoftBodyRodBendTwistConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyRodBendTwistConstraints</span>()</div>
+<div class="block">Test whether to visualize the rod bend/twist constraints of each soft
+ body. The settings are unaffected. (native attribute:
+ mDrawSoftBodyRodBendTwistConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyRodBendTwistConstraints()">getDrawSoftBodyRodBendTwistConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyRods()">
+<h3>getDrawSoftBodyRods</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyRods</span>()</div>
+<div class="block">Test whether to visualize the rods of each soft body. The settings are
+ unaffected. (native attribute: mDrawSoftBodyRods)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyRods()">getDrawSoftBodyRods</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyRodStates()">
+<h3>getDrawSoftBodyRodStates</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyRodStates</span>()</div>
+<div class="block">Test whether to visualize the rod orientations and angular velocities of
+ each soft body. The settings are unaffected. (native attribute:
+ mDrawSoftBodyRodStates)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyRodStates()">getDrawSoftBodyRodStates</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodySkinConstraints()">
+<h3>getDrawSoftBodySkinConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodySkinConstraints</span>()</div>
+<div class="block">Test whether to visualize the skin constraints of each soft body. The
+ settings are unaffected. (native attribute: mDrawSoftBodySkinConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodySkinConstraints()">getDrawSoftBodySkinConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyVertexVelocities()">
+<h3>getDrawSoftBodyVertexVelocities</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyVertexVelocities</span>()</div>
+<div class="block">Test whether to visualize the velocities of the vertices of each soft
+ body. The settings are unaffected. (native attribute:
+ mDrawSoftBodyVertexVelocities)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyVertexVelocities()">getDrawSoftBodyVertexVelocities</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyVertices()">
+<h3>getDrawSoftBodyVertices</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyVertices</span>()</div>
+<div class="block">Test whether to visualize the vertices of each soft body. The settings
+ are unaffected. (native attribute: mDrawSoftBodyVertices)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyVertices()">getDrawSoftBodyVertices</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSoftBodyVolumeConstraints()">
+<h3>getDrawSoftBodyVolumeConstraints</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSoftBodyVolumeConstraints</span>()</div>
+<div class="block">Test whether to visualize the volume constraints of each soft body. The
+ settings are unaffected. (native attribute:
+ mDrawSoftBodyVolumeConstraints)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSoftBodyVolumeConstraints()">getDrawSoftBodyVolumeConstraints</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawSupportDirection()">
+<h3>getDrawSupportDirection</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawSupportDirection</span>()</div>
+<div class="block">Test whether to visualize the direction mapped to a specific point when
+ <code>mDrawGetSupportFunction</code> is <code>true</code>. The settings are
+ unaffected. (native attribute: mDrawSupportDirection)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawSupportDirection()">getDrawSupportDirection</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawVelocity()">
+<h3>getDrawVelocity</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawVelocity</span>()</div>
+<div class="block">Test whether to visualize the velocity vector of each body. The settings
+ are unaffected. (native attribute: mDrawVelocity)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawVelocity()">getDrawVelocity</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getDrawWorldTransform()">
+<h3>getDrawWorldTransform</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">getDrawWorldTransform</span>()</div>
+<div class="block">Test whether to visualize the world transform of each body. The settings
+ are unaffected. (native attribute: mDrawWorldTransform)</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="readonly/ConstBodyManagerDrawSettings.html#getDrawWorldTransform()">getDrawWorldTransform</a></code>&nbsp;in interface&nbsp;<code><a href="readonly/ConstBodyManagerDrawSettings.html" title="interface in com.github.stephengold.joltjni.readonly">ConstBodyManagerDrawSettings</a></code></dd>
+<dt>Returns:</dt>
+<dd><code>true</code> if visualized, otherwise <code>false</code></dd>
 </dl>
 </section>
 </li>

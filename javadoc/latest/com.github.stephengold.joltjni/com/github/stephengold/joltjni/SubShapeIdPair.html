@@ -99,7 +99,8 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">SubShapeIdPair</span>
 <span class="extends-implements">extends <a href="JoltPhysicsObject.html" title="class in com.github.stephengold.joltjni">JoltPhysicsObject</a>
 implements <a href="readonly/ConstSubShapeIdPair.html" title="interface in com.github.stephengold.joltjni.readonly">ConstSubShapeIdPair</a></span></div>
-<div class="block">Identify a pair of colliding sub-shapes. (native type: SubShapeIDPair)</div>
+<div class="block">Identify a pair of colliding sub-shapes. Immutable except for <code>set()</code>.
+ (native type: SubShapeIDPair)</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -111,10 +112,25 @@ implements <a href="readonly/ConstSubShapeIdPair.html" title="interface in com.g
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">SubShapeIdPair</a>()</code></div>
+<div class="col-last even-row-color">
+<div class="block">Instantiate a default pair.</div>
+</div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(int,int,int,int)" class="member-name-link">SubShapeIdPair</a><wbr>(int&nbsp;body1Id,
+ int&nbsp;subShapeId1,
+ int&nbsp;body2Id,
+ int&nbsp;subShapeId2)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Instantiate a pair with the specified IDs.</div>
+</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(long)" class="member-name-link">SubShapeIdPair</a><wbr>(long&nbsp;pairVa)</code></div>
 <div class="col-last even-row-color">
 <div class="block">Instantiate a pair with the specified native object assigned but not
  owned.</div>
+</div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(com.github.stephengold.joltjni.readonly.ConstSubShapeIdPair)" class="member-name-link">SubShapeIdPair</a><wbr>(<a href="readonly/ConstSubShapeIdPair.html" title="interface in com.github.stephengold.joltjni.readonly">ConstSubShapeIdPair</a>&nbsp;original)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Instantiate a copy of the specified pair.</div>
 </div>
 </div>
 </section>
@@ -160,6 +176,11 @@ implements <a href="readonly/ConstSubShapeIdPair.html" title="interface in com.g
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Test whether the current pair is equivalent to the argument.</div>
 </div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(com.github.stephengold.joltjni.readonly.ConstSubShapeIdPair)" class="member-name-link">set</a><wbr>(<a href="readonly/ConstSubShapeIdPair.html" title="interface in com.github.stephengold.joltjni.readonly">ConstSubShapeIdPair</a>&nbsp;source)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Copy the argument to the current pair.</div>
+</div>
 </div>
 </div>
 </div>
@@ -187,6 +208,41 @@ implements <a href="readonly/ConstSubShapeIdPair.html" title="interface in com.g
 <h2>Constructor Details</h2>
 <ul class="member-list">
 <li>
+<section class="detail" id="&lt;init&gt;()">
+<h3>SubShapeIdPair</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SubShapeIdPair</span>()</div>
+<div class="block">Instantiate a default pair.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(com.github.stephengold.joltjni.readonly.ConstSubShapeIdPair)">
+<h3>SubShapeIdPair</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SubShapeIdPair</span><wbr><span class="parameters">(<a href="readonly/ConstSubShapeIdPair.html" title="interface in com.github.stephengold.joltjni.readonly">ConstSubShapeIdPair</a>&nbsp;original)</span></div>
+<div class="block">Instantiate a copy of the specified pair.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>original</code> - the box to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(int,int,int,int)">
+<h3>SubShapeIdPair</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SubShapeIdPair</span><wbr><span class="parameters">(int&nbsp;body1Id,
+ int&nbsp;subShapeId1,
+ int&nbsp;body2Id,
+ int&nbsp;subShapeId2)</span></div>
+<div class="block">Instantiate a pair with the specified IDs.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>body1Id</code> - the desired ID of the first body</dd>
+<dd><code>subShapeId1</code> - the desired ID of the first sub-shape</dd>
+<dd><code>body2Id</code> - the desired ID of the 2nd body</dd>
+<dd><code>subShapeId2</code> - the desired ID of the 2nd sub-shape</dd>
+</dl>
+</section>
+</li>
+<li>
 <section class="detail" id="&lt;init&gt;(long)">
 <h3>SubShapeIdPair</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SubShapeIdPair</span><wbr><span class="parameters">(long&nbsp;pairVa)</span></div>
@@ -207,6 +263,17 @@ implements <a href="readonly/ConstSubShapeIdPair.html" title="interface in com.g
 <section class="method-details" id="method-detail">
 <h2>Method Details</h2>
 <ul class="member-list">
+<li>
+<section class="detail" id="set(com.github.stephengold.joltjni.readonly.ConstSubShapeIdPair)">
+<h3>set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">set</span><wbr><span class="parameters">(<a href="readonly/ConstSubShapeIdPair.html" title="interface in com.github.stephengold.joltjni.readonly">ConstSubShapeIdPair</a>&nbsp;source)</span></div>
+<div class="block">Copy the argument to the current pair.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>source</code> - the box to copy (not <code>null</code>, unaffected)</dd>
+</dl>
+</section>
+</li>
 <li>
 <section class="detail" id="getBody1Id()">
 <h3>getBody1Id</h3>

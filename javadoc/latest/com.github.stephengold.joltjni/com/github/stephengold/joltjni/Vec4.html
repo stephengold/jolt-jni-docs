@@ -141,6 +141,15 @@ implements <a href="readonly/Vec4Arg.html" title="interface in com.github.stephe
 <div class="col-last odd-row-color">
 <div class="block">Instantiate a copy of the argument.</div>
 </div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.nio.FloatBuffer)" class="member-name-link">Vec4</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer)</code></div>
+<div class="col-last even-row-color">
+<div class="block">Instantiate from the specified buffer.</div>
+</div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(java.nio.FloatBuffer,int)" class="member-name-link">Vec4</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer,
+ int&nbsp;startPosition)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Instantiate from the specified position in the specified buffer.</div>
+</div>
 </div>
 </section>
 </li>
@@ -212,6 +221,17 @@ implements <a href="readonly/Vec4Arg.html" title="interface in com.github.stephe
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(com.github.stephengold.joltjni.readonly.Vec4Arg)" class="member-name-link">set</a><wbr>(<a href="readonly/Vec4Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec4Arg</a>&nbsp;source)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Set all 4 components from the argument.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(java.nio.FloatBuffer)" class="member-name-link">set</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Set all 4 components from the specified buffer.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#set(java.nio.FloatBuffer,int)" class="member-name-link">set</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer,
+ int&nbsp;startPosition)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Set all 4 components from the specified position in the specified buffer.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setW(float)" class="member-name-link">setW</a><wbr>(float&nbsp;w)</code></div>
@@ -344,6 +364,31 @@ implements <a href="readonly/Vec4Arg.html" title="interface in com.github.stephe
 </section>
 </li>
 <li>
+<section class="detail" id="&lt;init&gt;(java.nio.FloatBuffer)">
+<h3>Vec4</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vec4</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer)</span></div>
+<div class="block">Instantiate from the specified buffer.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>buffer</code> - the desired component values (not <code>null</code>, unaffected,
+ capacity&ge;4)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(java.nio.FloatBuffer,int)">
+<h3>Vec4</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vec4</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer,
+ int&nbsp;startPosition)</span></div>
+<div class="block">Instantiate from the specified position in the specified buffer.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>buffer</code> - the desired component values (not <code>null</code>, unaffected)</dd>
+<dd><code>startPosition</code> - the starting position in the buffer (&ge;0)</dd>
+</dl>
+</section>
+</li>
+<li>
 <section class="detail" id="&lt;init&gt;(com.github.stephengold.joltjni.readonly.Vec3Arg,float)">
 <h3>Vec4</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vec4</span><wbr><span class="parameters">(<a href="readonly/Vec3Arg.html" title="interface in com.github.stephengold.joltjni.readonly">Vec3Arg</a>&nbsp;vec,
@@ -401,6 +446,32 @@ implements <a href="readonly/Vec4Arg.html" title="interface in com.github.stephe
 <dt>Parameters:</dt>
 <dd><code>array</code> - the desired component values (not <code>null</code>, length&ge;4,
  unaffected)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="set(java.nio.FloatBuffer)">
+<h3>set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">set</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer)</span></div>
+<div class="block">Set all 4 components from the specified buffer.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>buffer</code> - the desired component values (not <code>null</code>,
+ capacity&ge;4, unaffected)</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="set(java.nio.FloatBuffer,int)">
+<h3>set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">set</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/FloatBuffer.html" title="class or interface in java.nio" class="external-link">FloatBuffer</a>&nbsp;buffer,
+ int&nbsp;startPosition)</span></div>
+<div class="block">Set all 4 components from the specified position in the specified buffer.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>buffer</code> - the desired component values (not <code>null</code>,
+ capacity&ge;startPosition+4, unaffected)</dd>
+<dd><code>startPosition</code> - the starting position in the buffer (&ge;0)</dd>
 </dl>
 </section>
 </li>
